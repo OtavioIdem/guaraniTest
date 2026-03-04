@@ -1,3 +1,13 @@
+Projeto Frontend
+Esté repositório contém uma aplicação frontend em Node V. 22.18.0 e npm 10.9.3 buildada via Docker.
+
+Rodando projeto
+docker build -t react-ts-app .
+docker run -p 3000:80 react-ts-app
+
+acesso
+http://localhost:3000
+
 Projeto Backend
 Este repositório contém uma aplicação backend em Java 21 com Spring Boot, conectada a um banco PostgreSQL via Docker, e documentada com Swagger.
 
